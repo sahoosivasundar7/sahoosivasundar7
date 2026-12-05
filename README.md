@@ -1,8 +1,8 @@
 <div align="center">
 
-![Midnight Sapphire](https://capsule-render.vercel.app/api?type=waving&color=0:020617,50:1e40af,100:06b6d4&height=210&section=header&text=SHIVSUNDAR&fontSize=48&fontColor=ffffff&desc=CODE%20%7C%20CREATE%20%7C%20INNOVATE&descAlignY=73)
+![Midnight Sapphire](https://capsule-render.vercel.app/api?type=waving&color=0:020617,50:1e40af,100:06b6d4&height=210&section=header&text=SIVA%20SUNDAR%20SAHOO&fontSize=40&fontColor=ffffff&desc=CODE%20%7C%20CREATE%20%7C%20INNOVATE&descAlignY=73)
 
-# Hi, I'm ShivSundar 👋
+# Hi, I'm Siva sundar sahoo 👋
 
 **Developer in Progress · Creative Technologist · AI Enthusiast**
 
@@ -50,3 +50,4 @@
 ![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:020617,50:1e40af,100:06b6d4&height=100&section=footer)
 
 </div>
+
