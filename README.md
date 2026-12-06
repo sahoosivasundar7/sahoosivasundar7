@@ -24,7 +24,7 @@ Node.js · SQL
 
 <img src="assets/engineering.svg" alt="" />
 
-Rust
+Rust · Docker
 
 ### Design & creative tools
 
