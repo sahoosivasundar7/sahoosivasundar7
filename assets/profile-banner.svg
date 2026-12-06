@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="210" viewBox="0 0 1000 210" role="img" aria-labelledby="title desc">
+  <title id="title">Siva Sundar Sahoo</title>
+  <desc id="desc">Code | Create | Innovate</desc>
+  <defs>
+    <linearGradient id="background" gradientUnits="userSpaceOnUse" x1="24.743" y1="-67.980" x2="975.257" y2="277.980">
+      <stop offset="0%" stop-color="#F8F8FF"/>
+      <stop offset="52%" stop-color="#FF4FA3"/>
+      <stop offset="100%" stop-color="#00DDF5"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#background)" d="M0 0H1000V183Q760 223 490 197T0 201Z"/>
+  <path fill="#fff" opacity=".23" d="M0 169Q245 217 520 181T1000 183Q760 223 490 197T0 201Z"/>
+  <g text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" fill="#17152C">
+    <text x="500" y="103" font-size="48" font-weight="700">Siva Sundar Sahoo</text>
+    <text x="500" y="143" font-size="19" letter-spacing="2">CODE | CREATE | INNOVATE</text>
+  </g>
+</svg>
