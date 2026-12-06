@@ -1,57 +1,79 @@
-<div align="center">
+# Siva Sundar Sahoo
 
-![Siva Sundar Sahoo — Code | Create | Innovate](assets/profile-banner.svg)
+<img src="assets/profile-banner.svg" width="100%" alt="SIVA SUNDAR SAHOO — CODE | CREATE | INNOVATE" />
 
-# Hi, I'm Siva Sundar Sahoo 👋
+**Building at the intersection of code, creativity and intelligent technology.**
 
-**Developer in Progress · Creative Technologist · AI Enthusiast**
+Creative Technologist | Developer in Progress | AI Enthusiast | DevOps Explorer
 
-</div>
+## Technology stack
 
-## About me
+### Development
 
-- Exploring Python and modern web development.
-- Building responsive digital experiences and creative tools.
-- Interested in generative AI, prompt engineering and automation.
+<img src="assets/development.svg" alt="" />
 
-## Technologies & tools
+Python · JavaScript · React · HTML5 · CSS3 · Tailwind CSS · Next.js
 
-<div align="center">
+### Backend & database
 
-![Python, JavaScript, React, HTML, CSS, Tailwind CSS, Next.js, Figma, Rust, Node.js, Git, GitHub and VS Code](https://skillicons.dev/icons?i=python,js,react,html,css,tailwind,nextjs,figma,rust,nodejs,git,github,vscode&perline=7)
+<img src="assets/backend.svg" alt="" />
 
-**Languages** · Python, JavaScript, SQL, Rust  
-**Web** · React, HTML, CSS, Tailwind CSS, Next.js, Node.js  
-**Design & development tools** · Figma, Git, GitHub, VS Code
+Node.js · SQL
 
-</div>
+### Engineering
 
-## AI & creative technology
+<img src="assets/engineering.svg" alt="" />
 
-![Generative AI](https://img.shields.io/badge/Generative_AI-111827?style=for-the-badge) ![Prompt Engineering](https://img.shields.io/badge/Prompt_Engineering-2563EB?style=for-the-badge) ![Automation](https://img.shields.io/badge/Automation-0891B2?style=for-the-badge)
+Rust
 
-## Current focus
+### Design & creative tools
 
-| Area | Focus |
-| --- | --- |
-| Python | Programming and automation |
-| Web | HTML, CSS and JavaScript |
-| Full stack | React and Node.js |
-| AI | Creative workflows and applications |
+<img src="assets/design.svg" alt="" />
+
+Figma · Git · GitHub · VS Code
+
+## Engineering focus
+
+- **Python development and workflow automation.** I’m exploring how to turn repetitive tasks into small scripts with predictable inputs and useful error messages.
+- **Modern web development and responsive UI engineering.** I’m learning how React components, CSS layouts and keyboard navigation work together on small screens.
+- **Creative technology and generative AI.** I’m experimenting with prompt design and how to compare outputs when one instruction changes.
+- **DevOps fundamentals.** I’m learning what happens between a local change and a repeatable build.
+
+## Featured projects
+
+These are planned projects. Their repositories, previews and demos have yet to be published.
+
+### File workflow assistant · Planned
+
+A Python tool that would suggest how to organize incoming files, preview each move and record approved changes in a local database.  
+**Proposed stack** · Python, SQL
+
+### Responsive portfolio · Planned
+
+A portfolio designed around project case studies, with the same content accessible by keyboard and on a narrow phone screen.  
+**Proposed stack** · React, Next.js, Tailwind CSS, Figma
+
+### Prompt comparison notebook · Planned
+
+An experiment log for comparing two generated images side by side and recording how a single prompt change affects composition or character consistency.  
+**Proposed stack** · Python, SQL, generative AI tools
 
 ## GitHub activity
 
-![GitHub statistics](https://github-readme-stats.vercel.app/api?username=sahoosivasundar7&show_icons=true&theme=tokyonight&hide_border=true)
+**1 public repository** as of 6 December 2026: [this profile README](https://github.com/sahoosivasundar7/sahoosivasundar7). There is no public application repository yet from which to rank programming languages.
 
-![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=sahoosivasundar7&layout=compact&theme=tokyonight&hide_border=true)
+[Contribution graph and activity](https://github.com/sahoosivasundar7#year-list-container) · [Public repositories](https://github.com/sahoosivasundar7?tab=repositories)
 
----
+## DevOps learning path
 
-<div align="center">
+1. **Git and GitHub** — Practice branching, reviewing diffs and merging a change.
+2. **Linux fundamentals** — Work with files, permissions, processes and shell commands.
+3. **Docker** — Package a small application and run it with a repeatable configuration.
+4. **GitHub Actions and CI/CD** — Learn to run checks on a pull request and understand how a passing build moves toward deployment.
+5. **Cloud infrastructure** — Explore how compute, storage and networking fit together when hosting an application.
 
-**Learn relentlessly. Build creatively. Improve continuously.**
+## Connect
 
-![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:020617,50:1e40af,100:06b6d4&height=100&section=footer)
+[![GitHub](assets/connect.svg) @sahoosivasundar7](https://github.com/sahoosivasundar7)
 
-</div>
-
+<img src="assets/signature.svg" width="100%" alt="Learn relentlessly. Build creatively. Engineer the future." />

@@ -1,17 +1,16 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="210" viewBox="0 0 1000 210" role="img" aria-labelledby="title desc">
-  <title id="title">Siva Sundar Sahoo</title>
-  <desc id="desc">Code | Create | Innovate</desc>
-  <defs>
-    <linearGradient id="background" gradientUnits="userSpaceOnUse" x1="407.765" y1="-148.414" x2="592.235" y2="358.414">
-      <stop offset="0%" stop-color="#F8F8FF"/>
-      <stop offset="52%" stop-color="#FF4FA3"/>
-      <stop offset="100%" stop-color="#00DDF5"/>
-    </linearGradient>
-  </defs>
-  <path fill="url(#background)" d="M0 0H1000V183Q760 223 490 197T0 201Z"/>
-  <path fill="#fff" opacity=".23" d="M0 169Q245 217 520 181T1000 183Q760 223 490 197T0 201Z"/>
-  <g text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" fill="#17152C">
-    <text x="500" y="103" font-size="48" font-weight="700">Siva Sundar Sahoo</text>
-    <text x="500" y="143" font-size="19" letter-spacing="2">CODE | CREATE | INNOVATE</text>
-  </g>
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="240" viewBox="0 0 960 240" role="img" aria-labelledby="title">
+<title id="title">SIVA SUNDAR SAHOO — CODE | CREATE | INNOVATE</title>
+<defs>
+  <linearGradient id="signature" gradientUnits="userSpaceOnUse" x1="385.283" y1="-140.232" x2="574.717" y2="380.232">
+    <stop stop-color="#F8F8FF"/><stop offset=".52" stop-color="#FF4FA3"/><stop offset="1" stop-color="#00DDF5"/>
+  </linearGradient>
+</defs>
+<rect width="960" height="240" rx="16" fill="url(#signature)"/>
+<path d="M0 193C262 116 535 304 960 149V224Q960 240 944 240H16Q0 240 0 224Z" fill="#FFFFFF" opacity=".21"/>
+<path d="M0 193C262 116 535 304 960 149" fill="none" stroke="#FFFFFF" opacity=".70"/>
+<path d="M0 216C323 126 565 306 960 177" fill="none" stroke="#00DDF5" opacity=".43"/>
+<g text-anchor="middle" font-family="Arial,Helvetica,sans-serif">
+  <text x="480" y="110" font-size="64" font-weight="700" letter-spacing="1" fill="#080B14">SIVA SUNDAR SAHOO</text>
+  <text x="480" y="152" font-size="23" font-weight="600" letter-spacing="3" fill="#111827">CODE | CREATE | INNOVATE</text>
+</g>
 </svg>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="154" viewBox="0 0 960 154" role="img" aria-labelledby="title">
+<title id="title">LEARN RELENTLESSLY. BUILD CREATIVELY. ENGINEER THE FUTURE.</title>
+<defs>
+  <linearGradient id="signature" gradientUnits="userSpaceOnUse" x1="399.103" y1="-145.262" x2="560.897" y2="299.262">
+    <stop stop-color="#F8F8FF"/><stop offset=".52" stop-color="#FF4FA3"/><stop offset="1" stop-color="#00DDF5"/>
+  </linearGradient>
+</defs>
+<rect width="960" height="154" rx="16" fill="#080B14"/>
+<rect x="24" y="24" width="5" height="106" rx="2.5" fill="url(#signature)"/>
+<g font-family="Arial,Helvetica,sans-serif" font-size="28" font-weight="700" fill="url(#signature)">
+  <text x="49" y="48">LEARN RELENTLESSLY.</text>
+  <text x="49" y="85">BUILD CREATIVELY.</text>
+  <text x="49" y="122">ENGINEER THE FUTURE.</text>
+</g>
+<path d="M555 153C720 153 775 34 960 34M619 153C765 153 822 50 960 50" fill="none" stroke="url(#signature)" opacity=".5"/>
+</svg>
