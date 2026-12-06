@@ -12,25 +12,37 @@ Creative Technologist | Developer in Progress | AI Enthusiast | DevOps Explorer
 
 <img src="assets/development.svg" alt="" />
 
-Python · JavaScript · React · HTML5 · CSS3 · Tailwind CSS · Next.js
+Python · JavaScript · React · HTML5 · CSS3
 
-### Backend & database
+### Web Frameworks
+
+<img src="assets/web-frameworks.svg" alt="" />
+
+Tailwind CSS · Next.js
+
+### Backend & Database
 
 <img src="assets/backend.svg" alt="" />
 
-Node.js · SQL
+Node.js (runtime) · SQL (query language)
 
-### Engineering
+### DevOps & Engineering
 
 <img src="assets/engineering.svg" alt="" />
 
-Rust · Docker
+Docker · Git · GitHub
 
-### Design & creative tools
+### Design & Creative Tools
 
 <img src="assets/design.svg" alt="" />
 
-Figma · Git · GitHub · VS Code
+Figma · VS Code
+
+### Systems Programming
+
+<img src="assets/systems.svg" alt="" />
+
+Rust (learning)
 
 ## Engineering focus
 
