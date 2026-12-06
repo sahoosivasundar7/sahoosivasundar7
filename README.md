@@ -1,8 +1,8 @@
 <div align="center">
 
-![Midnight Sapphire](https://capsule-render.vercel.app/api?type=waving&color=0:020617,50:1e40af,100:06b6d4&height=210&section=header&text=SIVA%20SUNDAR%20SAHOO&fontSize=40&fontColor=ffffff&desc=CODE%20%7C%20CREATE%20%7C%20INNOVATE&descAlignY=73)
+![Siva Sundar Sahoo — Code | Create | Innovate](assets/profile-banner.svg)
 
-# Hi, I'm Siva sundar sahoo 👋
+# Hi, I'm Siva Sundar Sahoo 👋
 
 **Developer in Progress · Creative Technologist · AI Enthusiast**
 
