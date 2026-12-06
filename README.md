@@ -18,7 +18,11 @@
 
 <div align="center">
 
-![Python, HTML, CSS, JavaScript, Node.js, React, Git, GitHub, VS Code](https://skillicons.dev/icons?i=python,html,css,js,nodejs,react,git,github,vscode&perline=5)
+![Python, JavaScript, React, HTML, CSS, Tailwind CSS, Next.js, Figma, Rust, Node.js, Git, GitHub and VS Code](https://skillicons.dev/icons?i=python,js,react,html,css,tailwind,nextjs,figma,rust,nodejs,git,github,vscode&perline=7)
+
+**Languages** · Python, JavaScript, SQL, Rust  
+**Web** · React, HTML, CSS, Tailwind CSS, Next.js, Node.js  
+**Design & development tools** · Figma, Git, GitHub, VS Code
 
 </div>
 
